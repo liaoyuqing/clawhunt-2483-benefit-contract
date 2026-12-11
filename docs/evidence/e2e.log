@@ -18,7 +18,7 @@ $ node scripts/e2e.mjs
 [PASS] AC=4 报错态 | expected=panel=1; 含错误码=true; 含重试=true | actual=panel=1; 含错误码=true; 含重试=true
 [PASS] AC=4 报错后重试恢复 | expected=contractCard=1 | actual=contractCard=1
 [e2e] console errors=0
-[e2e] video bytes=545771
+[e2e] video bytes=588186
 [e2e] TOTAL=18 PASS=18 FAIL=0
 [e2e] ALL CHECKS PASS
 EXIT=0

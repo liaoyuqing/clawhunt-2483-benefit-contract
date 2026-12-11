@@ -1,6 +1,6 @@
 # 会员权益与合同原型 · AC 状态断言日志
 # 生成命令: npm run e2e  (Playwright 直接打开 prototype/member-360-benefits.html)
-# 运行时间: 2026-12-11T03:44:13.660Z
+# 运行时间: 2026-12-11T05:19:50.111Z
 # 字段: AC | 状态项 | 期望 | 实测 | 证据文件 | 结果
 AC=1 | 状态项=合同摘要卡·正常 | 期望=level=normal; border=rgb(0, 82, 217); days=128 天; badge=正常; alert=0 | 实测=level=normal; border=rgb(0, 82, 217); days=128 天; badge=正常; alert=0 | 证据=01-contract-normal.png | 结果=PASS
 AC=1 | 状态项=合同摘要卡·即将到期 | 期望=level=warning; border=rgb(227, 115, 24); days=64 天; badge=即将到期; alert=1 | 实测=level=warning; border=rgb(227, 115, 24); days=64 天; badge=即将到期; alert=1 | 证据=02-contract-warning90.png | 结果=PASS

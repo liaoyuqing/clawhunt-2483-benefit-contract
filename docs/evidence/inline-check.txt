@@ -1,0 +1,13 @@
+# 单文件产物网络能力自检
+file=prototype/member-360-benefits.html
+bytes=177715
+sha256=ff80 121c dd57 b633 49c9 529e 7739 b715 3b58 b631 e164 180a af7a a97d 887f 6dcd
+count.fetch(=0
+count.XMLHttpRequest=0
+count.WebSocket=0
+count.sendBeacon=0
+count.import(=0
+count.script-src=0
+count.link=0
+count.style-inline=1
+result=PASS: all network APIs are 0

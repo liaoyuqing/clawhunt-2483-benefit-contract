@@ -7,6 +7,9 @@ export default defineConfig({
   base: './',
   plugins: [react()],
   build: {
+    // The page must not contain any network-capable browser API at all:
+    // dropping the modulepreload polyfill removes its fetch() helper.
+    modulePreload: { polyfill: false },
     target: 'es2019',
     cssCodeSplit: false,
     assetsInlineLimit: 0,
