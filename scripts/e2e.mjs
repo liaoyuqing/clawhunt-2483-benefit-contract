@@ -178,13 +178,13 @@ const sopText = clean(await page.textContent('[data-testid="sop-item"]'));
 const dialogAfter = await page.locator('[data-testid="renewal-dialog"]').count();
 const renewDisabled = await page.getAttribute('[data-testid="renewal-btn"]', 'disabled');
 await shot('09-renewal-success.png');
-await shotElement('[data-testid="sop-section"]', '10-sop-todo.png');
+await shotElement('[data-testid="sop-section"]', '10-sop-task.png');
 check(
   '3',
   '续约成功提示与 SOP 待办',
   'toast=续约提醒已生成 SOP 待办 SOP-DEMO-0001，已通知会员运营组; sop=1; item含SOP-DEMO-0001=true; status含待处理=true; dialog=0; btn=disabled',
   'toast=' + toastText + '; sop=' + sopCount + '; item含SOP-DEMO-0001=' + sopText.includes('SOP-DEMO-0001') + '; status含待处理=' + sopText.includes('待处理') + '; dialog=' + dialogAfter + '; btn=' + (renewDisabled === '' ? 'disabled' : renewDisabled),
-  '09-renewal-success.png; 10-sop-todo.png',
+  '09-renewal-success.png; 10-sop-task.png',
 );
 
 /* ---------- adjust entitlement: validation, pending, duplicate ---------- */

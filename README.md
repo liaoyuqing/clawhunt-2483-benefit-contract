@@ -58,7 +58,7 @@ dist/assets/app.js     165.77 kB │ gzip: 53.63 kB
 
 ```text
 [e2e] console errors=0
-[e2e] video bytes=646354
+[e2e] video bytes=545771
 [e2e] TOTAL=18 PASS=18 FAIL=0
 [e2e] ALL CHECKS PASS
 ```

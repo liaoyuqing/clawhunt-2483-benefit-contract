@@ -1,6 +1,6 @@
 # 会员权益与合同原型 · AC 状态断言日志
 # 生成命令: npm run e2e  (Playwright 直接打开 prototype/member-360-benefits.html)
-# 运行时间: 2026-12-11T03:21:17.641Z
+# 运行时间: 2026-12-11T03:44:13.660Z
 # 字段: AC | 状态项 | 期望 | 实测 | 证据文件 | 结果
 AC=1 | 状态项=合同摘要卡·正常 | 期望=level=normal; border=rgb(0, 82, 217); days=128 天; badge=正常; alert=0 | 实测=level=normal; border=rgb(0, 82, 217); days=128 天; badge=正常; alert=0 | 证据=01-contract-normal.png | 结果=PASS
 AC=1 | 状态项=合同摘要卡·即将到期 | 期望=level=warning; border=rgb(227, 115, 24); days=64 天; badge=即将到期; alert=1 | 实测=level=warning; border=rgb(227, 115, 24); days=64 天; badge=即将到期; alert=1 | 证据=02-contract-warning90.png | 结果=PASS
@@ -10,7 +10,7 @@ AC=2 | 状态项=权益用量表四行 | 期望=rows=4; meeting_room=40/46/已�
 AC=2 | 状态项=使用明细筛选 | 期望=all=10; visitor=3 | 实测=all=10; visitor=3 | 证据=05-usage-detail.png | 结果=PASS
 AC=4 | 状态项=历史合同折叠 | 期望=collapsed=0; expanded=2; toggle=历史合同（2）▾收起 | 实测=collapsed=0; expanded=2; toggle=历史合同（2）▾收起 | 证据=07-history-expanded.png | 结果=PASS
 AC=3 | 状态项=续约确认弹窗 | 期望=dialog=1; 含合同HT-DEMO-0001=true; 含负责人会员运营组=true | 实测=dialog=1; 含合同HT-DEMO-0001=true; 含负责人会员运营组=true | 证据=08-renewal-confirm.png | 结果=PASS
-AC=3 | 状态项=续约成功提示与 SOP 待办 | 期望=toast=续约提醒已生成 SOP 待办 SOP-DEMO-0001，已通知会员运营组; sop=1; item含SOP-DEMO-0001=true; status含待处理=true; dialog=0; btn=disabled | 实测=toast=续约提醒已生成 SOP 待办 SOP-DEMO-0001，已通知会员运营组; sop=1; item含SOP-DEMO-0001=true; status含待处理=true; dialog=0; btn=disabled | 证据=09-renewal-success.png; 10-sop-todo.png | 结果=PASS
+AC=3 | 状态项=续约成功提示与 SOP 待办 | 期望=toast=续约提醒已生成 SOP 待办 SOP-DEMO-0001，已通知会员运营组; sop=1; item含SOP-DEMO-0001=true; status含待处理=true; dialog=0; btn=disabled | 实测=toast=续约提醒已生成 SOP 待办 SOP-DEMO-0001，已通知会员运营组; sop=1; item含SOP-DEMO-0001=true; status含待处理=true; dialog=0; btn=disabled | 证据=09-renewal-success.png; 10-sop-task.png | 结果=PASS
 AC=4 | 状态项=调整申请表单校验 | 期望=errors=3; 含请选择调整项=true; 含请填写调整数量=true; 含请填写调整原因=true | 实测=errors=3; 含请选择调整项=true; 含请填写调整数量=true; 含请填写调整原因=true | 证据=11-adjust-form-errors.png | 结果=PASS
 AC=4 | 状态项=权益调整申请待审批 | 期望=status=待审批; count=1 | 实测=status=待审批; count=1 | 证据=12-adjust-pending.png | 结果=PASS
 AC=4 | 状态项=同一权益项重复申请拦截 | 期望=duplicate=1; 含 AJ-DEMO-0001=true | 实测=duplicate=1; 含 AJ-DEMO-0001=true | 证据=13-adjust-duplicate.png | 结果=PASS
