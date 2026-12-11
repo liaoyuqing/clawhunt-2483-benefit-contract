@@ -1,0 +1,6 @@
+node_modules/
+.vite/
+dist/
+docs/evidence/video-raw/
+test-results/
+*.log.tmp

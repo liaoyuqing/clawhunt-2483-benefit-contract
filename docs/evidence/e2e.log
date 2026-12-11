@@ -1,0 +1,24 @@
+$ node scripts/e2e.mjs
+[e2e] opened prototype\member-360-benefits.html
+[PASS] AC=1 合同摘要卡·正常 | expected=level=normal; border=rgb(0, 82, 217); days=128 天; badge=正常; alert=0 | actual=level=normal; border=rgb(0, 82, 217); days=128 天; badge=正常; alert=0
+[PASS] AC=1 合同摘要卡·即将到期 | expected=level=warning; border=rgb(227, 115, 24); days=64 天; badge=即将到期; alert=1 | actual=level=warning; border=rgb(227, 115, 24); days=64 天; badge=即将到期; alert=1
+[PASS] AC=1 合同摘要卡·临期提醒 | expected=level=danger; border=rgb(213, 73, 65); days=18 天; badge=临期提醒; alert=1 | actual=level=danger; border=rgb(213, 73, 65); days=18 天; badge=临期提醒; alert=1
+[PASS] AC=2 超额行样式 | expected=tag=已超额 6 小时; bar=100% | actual=tag=已超额 6 小时; bar=100%
+[PASS] AC=2 权益用量表四行 | expected=rows=4; meeting_room=40/46/已超额 6/over; event_seat=12/7/5/normal; matchmaking=8/6/2/normal; visitor=200/128/72/normal;  | actual=rows=4; meeting_room=40/46/已超额 6/over; event_seat=12/7/5/normal; matchmaking=8/6/2/normal; visitor=200/128/72/normal; 
+[PASS] AC=2 使用明细筛选 | expected=all=10; visitor=3 | actual=all=10; visitor=3
+[PASS] AC=4 历史合同折叠 | expected=collapsed=0; expanded=2; toggle=历史合同（2）▾收起 | actual=collapsed=0; expanded=2; toggle=历史合同（2）▾收起
+[PASS] AC=3 续约确认弹窗 | expected=dialog=1; 含合同HT-DEMO-0001=true; 含负责人会员运营组=true | actual=dialog=1; 含合同HT-DEMO-0001=true; 含负责人会员运营组=true
+[PASS] AC=3 续约成功提示与 SOP 待办 | expected=toast=续约提醒已生成 SOP 待办 SOP-DEMO-0001，已通知会员运营组; sop=1; item含SOP-DEMO-0001=true; status含待处理=true; dialog=0; btn=disabled | actual=toast=续约提醒已生成 SOP 待办 SOP-DEMO-0001，已通知会员运营组; sop=1; item含SOP-DEMO-0001=true; status含待处理=true; dialog=0; btn=disabled
+[PASS] AC=4 调整申请表单校验 | expected=errors=3; 含请选择调整项=true; 含请填写调整数量=true; 含请填写调整原因=true | actual=errors=3; 含请选择调整项=true; 含请填写调整数量=true; 含请填写调整原因=true
+[PASS] AC=4 权益调整申请待审批 | expected=status=待审批; count=1 | actual=status=待审批; count=1
+[PASS] AC=4 同一权益项重复申请拦截 | expected=duplicate=1; 含 AJ-DEMO-0001=true | actual=duplicate=1; 含 AJ-DEMO-0001=true
+[PASS] AC=4 无合同空态 | expected=panel=1; 含标题=true; 含入口=true | actual=panel=1; 含标题=true; 含入口=true
+[PASS] AC=4 权益未配置 | expected=panel=1; 含权益未配置=true; contractCard=1 | actual=panel=1; 含权益未配置=true; contractCard=1
+[PASS] AC=4 加载态 | expected=busy=true; 含正在加载=true | actual=busy=true; 含正在加载=true
+[PASS] AC=4 报错态 | expected=panel=1; 含错误码=true; 含重试=true | actual=panel=1; 含错误码=true; 含重试=true
+[PASS] AC=4 报错后重试恢复 | expected=contractCard=1 | actual=contractCard=1
+[e2e] console errors=0
+[e2e] video bytes=646354
+[e2e] TOTAL=18 PASS=18 FAIL=0
+[e2e] ALL CHECKS PASS
+EXIT=0

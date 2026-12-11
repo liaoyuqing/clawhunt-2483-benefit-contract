@@ -1,0 +1,18 @@
+$ npm run build
+
+> clawhunt-2483-benefit-contract@1.0.0 build
+> tsc --noEmit && vite build && node scripts/build-single.mjs
+
+vite v5.4.11 building for production...
+transforming...
+✓ 47 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html          0.38 kB │ gzip:  0.29 kB
+dist/assets/style.css    9.69 kB │ gzip:  2.75 kB
+dist/assets/app.js     165.77 kB │ gzip: 53.63 kB
+✓ built in 596ms
+[single] wrote prototype/member-360-benefits.html
+[single] bytes=178425
+[single] external assets=0
+EXIT=0

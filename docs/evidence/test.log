@@ -1,0 +1,15 @@
+$ npx vitest run
+
+ RUN  v2.1.8 .
+
+ ✓ src/lib/entitlements.test.ts (4 tests) 4ms
+ ✓ src/lib/validation.test.ts (6 tests) 7ms
+ ✓ src/lib/dates.test.ts (7 tests) 8ms
+ ✓ src/lib/records.test.ts (4 tests) 7ms
+ ✓ src/lib/money.test.ts (7 tests) 31ms
+
+ Test Files  5 passed (5)
+      Tests  28 passed (28)
+   Start at  11:16:31
+   Duration  7.33s (transform 341ms, setup 0ms, collect 512ms, tests 57ms, environment 2ms, prepare 844ms)
+EXIT=0
